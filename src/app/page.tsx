@@ -30,34 +30,27 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Chi siamo",
-          id: "about",
-        },
+          name: "Chi siamo",          id: "about"},
         {
-          name: "Contatti",
-          id: "contact",
-        },
+          name: "Contatti",          id: "contact"},
         {
-          name: "Dove siamo",
-          id: "faq",
-        },
+          name: "Dove siamo",          id: "faq"},
       ]}
       brandName="Nuova Luce s.r.l."
+      button={{
+        text: "Contattaci",        href: "#contact"}}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{
-        variant: "radial-gradient",
-      }}
+        variant: "radial-gradient"}}
       title="Nuova Luce s.r.l."
       description="Lampade e oggetti per ambienti da vivere. Nel tempo."
       buttons={[
         {
-          text: "Contattaci",
-          href: "#contact",
-        },
+          text: "Contattaci",          href: "#contact"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/portrait-young-young-woman-sitting-modern-cafe_171337-17121.jpg"
     />
@@ -81,20 +74,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "loc",
-          title: "Indirizzo",
-          content: "Via di Porta Castello 30/31 – 00193 Roma",
-        },
+          id: "loc",          title: "Indirizzo",          content: "Via di Porta Castello 30/31 – 00193 Roma"},
         {
-          id: "time",
-          title: "Orari",
-          content: "Lunedì–Sabato: 10:30–13:30 / 16:30–19:00",
-        },
+          id: "time",          title: "Orari",          content: "Lunedì–Sabato: 10:30–13:30 / 16:30–19:00"},
         {
-          id: "map",
-          title: "Indicazioni",
-          content: "Dalla Metro Ottaviano (linea A), camminare verso Castel Sant'Angelo. Il negozio si trova in posizione centrale e accessibile.",
-        },
+          id: "map",          title: "Indicazioni",          content: "Dalla Metro Ottaviano (linea A), camminare verso Castel Sant'Angelo. Il negozio si trova in posizione centrale e accessibile."},
       ]}
       sideTitle="Come arrivare"
       sideDescription="Ci troviamo nel cuore di Roma, a pochi passi da Castel Sant'Angelo. Dalla fermata Metro A Ottaviano, una breve e piacevole passeggiata vi porterà nel nostro showroom."
@@ -109,12 +93,7 @@ export default function LandingPage() {
       title="Partner e Design"
       description="Collaboriamo con i migliori brand del panorama del design italiano per offrire selezioni esclusive."
       names={[
-        "Flos",
-        "Artemide",
-        "FontanaArte",
-        "Foscarini",
-        "Oluce",
-      ]}
+        "Flos",        "Artemide",        "FontanaArte",        "Foscarini",        "Oluce"]}
       tag="Eccellenza"
     />
   </div>
@@ -123,20 +102,15 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={true}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Contatti"
       title="Siamo a vostra disposizione"
       description="Per informazioni o richieste personalizzate, contattate Gianluca Tosto. Siamo lieti di assistervi nella scelta della luce perfetta."
       buttons={[
         {
-          text: "Chiama: 06 6867526",
-          href: "tel:+39066867526",
-        },
+          text: "Chiama: 06 6867526",          href: "tel:+39066867526"},
         {
-          text: "Invia email",
-          href: "mailto:info.nuovaluce@gmail.com",
-        },
+          text: "Invia email",          href: "mailto:info.nuovaluce@gmail.com"},
       ]}
     />
   </div>
